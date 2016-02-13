@@ -77,3 +77,7 @@ So, as you can see, we just added what we defined until now, and also added an `
 You can test this out by hitting `Ctrl+Enter` or hitting the `Run` button in the toolbar above. You can also add some CSS to it to make it look a bit better. Feel free to change the CSS while the app is running. It will be updated live without resetting any state. Here is a link to the above working live: http://awal.js.org/alpg/?gist=cd95208996ac97a8c6c1.
 
 Once you have made your first algorithm, feel free to hit the `Save` button. That will change the url in the address bar, which you can then give to anyone else, and they will see what you see!
+
+## Logging from your algorithm
+
+The `logger` object is made available to the algorithm code which implements the following methods: `log`, `error`, `warning`, `info`, `debug`, and `createNew` (which returns a sub-logger, if needed). These logs are printed to the app console with timestamps and a color hint based on the log level.
