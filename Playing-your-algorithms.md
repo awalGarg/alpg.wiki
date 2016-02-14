@@ -8,4 +8,4 @@ Note that switching a frame manually will pause automatic playback, and playing 
 
 ## Keyboard Shortcuts
 
-The Left and Right arrow keys will switch the previous and next frame respectively. More shortcut keys are planned. If you have specific ones in my mind, please open an issue.
+The Left and Right arrow keys will switch the previous and next frame respectively, and Spacebar will play/pause. More shortcut keys are planned. If you have specific ones in my mind, please open an issue.
